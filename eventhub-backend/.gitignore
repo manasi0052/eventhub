@@ -1,0 +1,12 @@
+# Target build directory
+/target/
+
+# IDE directories
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+
+# Logs
+*.log

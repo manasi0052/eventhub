@@ -1,0 +1,17 @@
+# Local portable Maven binary
+apache-maven-3.9.6/
+
+# IDE directories and files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
